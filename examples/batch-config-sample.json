@@ -1,0 +1,170 @@
+{
+  "description": "バッチ生成設定のサンプル - 複数のドキュメントタイプの例",
+  "batches": [
+    {
+      "name": "提案書バッチ",
+      "template": "proposal-vars",
+      "output_dir": "/work/proposals",
+      "items": [
+        {
+          "output_name": "proposal-system-a.md",
+          "variables": {
+            "title": "システムA導入提案",
+            "author": "山田太郎",
+            "summary": "システムAを導入することで、業務効率を30%向上させます。",
+            "background": "現在の手作業による処理は時間がかかり、ミスも発生しやすい状況です。",
+            "purpose": "業務の自動化と品質向上を実現します。",
+            "proposal_overview": "システムAによる業務自動化",
+            "budget": "初期費用: 500万円、運用費用: 月額10万円"
+          }
+        },
+        {
+          "output_name": "proposal-system-b.md",
+          "variables": {
+            "title": "システムB移行提案",
+            "author": "鈴木花子",
+            "summary": "既存システムからシステムBへの移行により、コスト削減を実現します。",
+            "background": "現行システムの保守コストが年々増加しています。",
+            "purpose": "保守コストの削減とシステムの近代化を実現します。",
+            "proposal_overview": "システムBへの段階的移行",
+            "budget": "移行費用: 300万円、年間コスト削減: 200万円"
+          }
+        }
+      ]
+    },
+    {
+      "name": "報告書バッチ",
+      "template": "report-vars",
+      "output_dir": "/work/reports",
+      "items": [
+        {
+          "output_name": "report-q1-sales.md",
+          "variables": {
+            "title": "2025年度Q1売上報告書",
+            "author": "営業部 佐藤一郎",
+            "period": "2025年4月〜6月",
+            "summary": "Q1の売上は前年同期比115%を達成しました。",
+            "background": "新製品の投入と営業体制の強化を実施。",
+            "results": "売上高: 10億円（目標比105%）、新規顧客獲得: 50社",
+            "analysis": "新製品Xが売上増に大きく貢献。特に製造業向けが好調。",
+            "issues": "物流コストの増加、納期遅延の発生",
+            "next_actions": "物流体制の見直し、在庫管理の改善"
+          }
+        },
+        {
+          "output_name": "report-project-alpha.md",
+          "variables": {
+            "title": "プロジェクトAlpha 完了報告書",
+            "author": "PM 高橋健",
+            "period": "2024年10月〜2025年3月",
+            "summary": "プロジェクトAlphaは予定通り完了しました。",
+            "background": "基幹システムの刷新プロジェクト",
+            "results": "全機能の実装完了、ユーザー受入テスト合格",
+            "analysis": "アジャイル手法の採用により柔軟な対応が可能に",
+            "issues": "初期段階での要件変更が多発",
+            "next_actions": "保守運用体制への移行、ユーザートレーニングの実施"
+          }
+        }
+      ]
+    },
+    {
+      "name": "議事録バッチ",
+      "template": "meeting-summary-vars",
+      "output_dir": "/work/summaries",
+      "items": [
+        {
+          "output_name": "meeting-2025-01-15.md",
+          "variables": {
+            "title": "定例営業会議 議事録",
+            "date": "2025年1月15日",
+            "location": "本社会議室A",
+            "attendees": "部長: 山本、課長: 田中、メンバー: 佐藤、鈴木、高橋",
+            "agenda": "1. 1月度売上報告、2. 新規案件共有、3. 来月の方針",
+            "summary": "1月度の売上は目標達成。新規大型案件3件が進行中。",
+            "decisions": "1. 新規案件Aは田中課長が担当、2. 来月の目標を10%上方修正",
+            "action_items": "1. 佐藤: 見積書作成（期限: 1/20）、2. 鈴木: 顧客訪問日程調整（期限: 1/18）"
+          }
+        },
+        {
+          "output_name": "meeting-2025-01-22.md",
+          "variables": {
+            "title": "プロジェクト進捗会議 議事録",
+            "date": "2025年1月22日",
+            "location": "オンライン（Teams）",
+            "attendees": "PM: 高橋、開発: 伊藤、木村、テスト: 渡辺",
+            "agenda": "1. 開発進捗確認、2. テスト計画レビュー、3. リスク確認",
+            "summary": "開発は予定通り進行。テスト計画は承認済み。",
+            "decisions": "1. テスト開始日を2/1に確定、2. 追加リソース1名をアサイン",
+            "action_items": "1. 伊藤: 単体テスト完了（期限: 1/31）、2. 渡辺: テスト環境準備（期限: 1/30）"
+          }
+        }
+      ]
+    },
+    {
+      "name": "FAQバッチ",
+      "template": "faq-vars",
+      "output_dir": "/work/faq",
+      "items": [
+        {
+          "output_name": "faq-product-x.md",
+          "variables": {
+            "title": "製品X よくある質問",
+            "author": "サポート部",
+            "target_audience": "製品Xをご利用のお客様",
+            "category": "製品サポート",
+            "faq_items": "Q1: 製品Xの動作環境は？ A1: Windows 10以降、macOS 12以降\nQ2: ライセンスの移行は可能？ A2: サポート窓口にご連絡ください\nQ3: アップデート方法は？ A3: 設定画面から自動更新を有効にしてください"
+          }
+        },
+        {
+          "output_name": "faq-hr-policy.md",
+          "variables": {
+            "title": "人事制度FAQ",
+            "author": "人事部",
+            "target_audience": "全社員",
+            "category": "社内制度",
+            "faq_items": "Q1: 有給休暇の申請方法は？ A1: 社内システムから3営業日前までに申請\nQ2: 在宅勤務の上限は？ A2: 週3日まで（部門長承認が必要）\nQ3: 育児休業の期間は？ A3: 子が1歳になるまで（延長可能）"
+          }
+        }
+      ]
+    },
+    {
+      "name": "業務マニュアルバッチ",
+      "template": "operation-manual-vars",
+      "output_dir": "/work/manuals",
+      "items": [
+        {
+          "output_name": "manual-expense-claim.md",
+          "variables": {
+            "title": "経費精算マニュアル",
+            "author": "経理部",
+            "version": "1.0",
+            "business_name": "経費精算業務",
+            "target_users": "全社員",
+            "purpose": "経費精算の標準手順を定め、正確かつ迅速な精算処理を実現する",
+            "scope": "交通費、出張費、備品購入費等の経費精算",
+            "prerequisites": "社員証、経費精算システムへのアクセス権",
+            "procedure_overview": "1. 領収書の準備、2. システム入力、3. 上長承認、4. 経理確認、5. 振込",
+            "notes": "領収書は必ず原本を提出。クレジットカード明細のみは不可",
+            "contact": "経理部 内線1234、email: keiri@example.com"
+          }
+        },
+        {
+          "output_name": "manual-customer-inquiry.md",
+          "variables": {
+            "title": "顧客問い合わせ対応マニュアル",
+            "author": "カスタマーサポート部",
+            "version": "2.1",
+            "business_name": "顧客問い合わせ対応",
+            "target_users": "カスタマーサポート担当者",
+            "purpose": "顧客からの問い合わせに対して、一貫性のある高品質な対応を行う",
+            "scope": "電話・メール・チャットでの問い合わせ対応",
+            "prerequisites": "CRMシステムへのアクセス権、製品知識研修の修了",
+            "procedure_overview": "1. 問い合わせ受付、2. 内容確認・分類、3. 回答作成、4. 対応記録、5. フォローアップ",
+            "notes": "対応時間目標: 電話は即時、メールは24時間以内。エスカレーション基準を遵守",
+            "contact": "SVリーダー 内線2345、緊急時: 090-xxxx-xxxx"
+          }
+        }
+      ]
+    }
+  ]
+}
