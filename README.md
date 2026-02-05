@@ -1,4 +1,4 @@
-# Universal Document Generator
+# Document Generator
 
 汎用的なドキュメント生成スキル。対話を通じてユーザーの要件を明確化し、テンプレートに基づいて高品質なドキュメントを生成します。
 
@@ -13,7 +13,7 @@
 ## ディレクトリ構成
 
 ```
-universal-document-generator/
+document-generator/
 ├── README.md                  # この説明ファイル
 ├── SKILL.md                   # スキル定義（メイン）
 ├── questions/
